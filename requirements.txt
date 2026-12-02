@@ -1,0 +1,10 @@
+altair==6.3.0
+ipykernel
+matplotlib
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.9.1
+seaborn
+setuptools<82  # ydata-profiling imports pkg_resources
+streamlit==1.68.0
+ydata-profiling[notebook]
